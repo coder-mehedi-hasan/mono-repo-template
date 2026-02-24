@@ -11,13 +11,19 @@ export function Test() {
         <View
             style={{
                 flex: 1,
-                justifyContent: "center",
                 alignItems: "center",
-                padding: "20px"
+                justifyContent: "center",
             }}
         >
             <View>
-                {tasks?.map(({ _id, text }) => <Text style={{ color: "#fff" }} key={_id}>{text}</Text>)}
+                {
+                    tasks?.map((t, i) => {
+                        return (
+                            <Text style={{ color: "#000" }} key={i}>test</Text>
+                        )
+                    })
+                }
+                {/* {tasks?.map(({ _id, text }) => <Text style={{ color: "#000" }} key={_id}>{text}</Text>)} */}
             </View>
         </View>
     )
