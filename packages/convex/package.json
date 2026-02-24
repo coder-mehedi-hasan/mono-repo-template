@@ -1,0 +1,26 @@
+{
+  "name": "@repo/convex",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "convex dev",
+    "deploy": "convex deploy",
+    "build": "convex deploy",
+    "codegen": "convex codegen",
+    "check-types": "tsc --noEmit",
+    "migrate": "tsx migrations/migrate.ts"
+  },
+  "dependencies": {
+    "convex": "catalog:",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@repo/typescript-config": "*",
+    "dotenv": "^17.2.3",
+    "tsx": "^4.19.2",
+    "typescript": "catalog:"
+  },
+  "exports": {
+  }
+}
