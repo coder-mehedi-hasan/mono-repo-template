@@ -22,5 +22,8 @@
     "typescript": "catalog:"
   },
   "exports": {
+    ".": "./convex/_generated/api.js",
+    "./client": "./src/index.ts",
+    "./dataModel": "./convex/_generated/dataModel.js"
   }
 }
